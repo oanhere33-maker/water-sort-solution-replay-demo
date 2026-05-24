@@ -1,3 +1,5 @@
+- [Live Demo](https://oanhere33-maker.github.io/water-sort-solution-replay-demo/)
+
 # Water Sort Solution Replay Demo
 
 A lightweight static HTML5 demo for replaying prepared Water Sort solutions from Cocos guide pages.
