@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Sort Solution Replay Demo</title>
+  <meta name="description" content="Replay selected Water Sort puzzle solutions step by step using sample levels based on Cocos guide pages.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="tool-panel" aria-labelledby="demo-title">
+      <header class="tool-header">
+        <div>
+          <p class="eyebrow">Guide Replay Demo</p>
+          <h1 id="demo-title">Water Sort Solution Replay Demo</h1>
+          <p class="intro">Replay selected Water Sort puzzle solutions step by step. These sample levels are based on Cocos guide pages.</p>
+        </div>
+      </header>
+
+      <section class="control-row" aria-label="Guide replay controls">
+        <label class="select-field" for="level-select">
+          <span>Select guide level</span>
+          <select id="level-select"></select>
+        </label>
+        <button id="replay-btn" type="button">Replay Solution</button>
+      </section>
+
+      <section class="status-card" aria-live="polite">
+        <div>
+          <strong id="level-name">Guide level</strong>
+          <span id="level-note">Choose a guide level to replay its prepared solution.</span>
+        </div>
+      </section>
+
+      <section class="layout-section" aria-labelledby="layout-title">
+        <h2 id="layout-title">Initial Bottle Layout</h2>
+        <div id="bottle-preview" class="bottle-preview"></div>
+      </section>
+
+      <section class="json-section is-collapsed" aria-labelledby="json-title">
+        <div class="section-title-row">
+          <h2 id="json-title">Level JSON</h2>
+          <button id="json-toggle" class="secondary-button" type="button" aria-expanded="false">Show JSON</button>
+        </div>
+        <pre id="json-output" class="json-output" hidden></pre>
+      </section>
+
+      <section class="solution-section" aria-labelledby="solution-title">
+        <div class="section-title-row">
+          <h2 id="solution-title">Solution Replay</h2>
+          <span id="replay-summary" class="replay-summary">Step 0 / 0</span>
+        </div>
+        <div id="solution-output" class="solution-output">Select a guide level, then click Replay Solution.</div>
+      </section>
+
+      <footer class="links">
+        <a id="guide-link" href="#" target="_blank" rel="noopener noreferrer">Read Full Guide</a>
+        <a href="https://cocos.app/tools/sort-solver" target="_blank" rel="noopener noreferrer">Open Full Solver</a>
+        <a href="https://cocos.app/collection/water-sorting-games" target="_blank" rel="noopener noreferrer">Play Water Sort Games</a>
+      </footer>
+    </section>
+  </main>
+  <script src="./demo-levels.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

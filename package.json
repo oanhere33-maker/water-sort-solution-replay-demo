@@ -1,0 +1,15 @@
+{
+  "name": "water-sort-solution-replay-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static Water Sort solution replay demo built from Cocos guide share data.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "start": "vite --host 0.0.0.0",
+    "build": "node -e \"require('fs').accessSync('index.html'); require('fs').accessSync('style.css'); require('fs').accessSync('script.js'); require('fs').accessSync('demo-levels.js'); console.log('Static demo files are ready.')\""
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "license": "MIT"
+}
