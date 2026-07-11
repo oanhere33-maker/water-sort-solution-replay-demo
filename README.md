@@ -14,6 +14,7 @@ The demo is designed for static hosting such as GitHub Pages, itch.io, Netlify, 
 - [Water Sort Solver Tool](https://cocos.app/tools/sort-solver)
 - [Water Sort Guides](https://cocos.app/guide/sort-solver)
 - [Play Sort Water Now](https://cocos.app/game/sort-water-now)
+- [Daily Challenge](https://sortinggames.io/daily-water-sort/)
 
 ## 📸 Screenshots
 
